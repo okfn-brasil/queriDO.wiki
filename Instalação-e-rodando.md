@@ -13,4 +13,6 @@ cd querido
 python src/collectors/getMateria.py --help
 ```
 
-deu pau
+* opção `--edition=<value>` o que faz?
+* opção `--document=<value>` o que faz?
+* opção `--store` o que faz?
