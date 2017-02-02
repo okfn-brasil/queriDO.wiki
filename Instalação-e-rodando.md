@@ -10,5 +10,7 @@ cd querido
 (supondo já na pasta do clone)
 
 ```
-python xxx
+python src/collectors/getMateria.py --help
 ```
+
+deu pau
