@@ -4,15 +4,12 @@
 cd ~
 git clone https://github.com/okfn-brasil/queriDO.git
 cd queriDO
-python src/getHtm.py 
+mkdir html_clean
+php src/clean2.php 
 ```
 
-OPS deu pau!
+gera os HTMLs que substituiriam aqueles da pasta preservada como `/html`.
 
-```
-Traceback (most recent call last):
-  File "src/getHtm.py", line 7, in <module>
-    import requests
-ImportError: No module named requests
+Rodando Python's: por hora o principal demonstrar como a pasta `/newhtml`  foi obtida, pois será o algoritmo de coleta e seus resultados sujeitos da *preservação digital*.
 
-```
+
