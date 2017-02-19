@@ -44,7 +44,7 @@ INSERT INTO t (label,note) VALUES
 ;
 ```
 
-Config file: `cat > postgrest.cfg`
+Config file: `cat > postgrest.conf`
 ```
   db-uri = "postgres://postgres:postgres@localhost:5432/restest"
   db-schema = "public"
@@ -54,7 +54,9 @@ Config file: `cat > postgrest.cfg`
   server-host = "*4"
   server-port = 3000
 ^D
+./postgrest postgrest.cfg </dev/null >/var/log/postgrest.log 2>&1 &
 ```
+
 
 ## Apoio
 * [how-to-install-and-use-postgresql-on-ubuntu-16-04](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-16-04)
