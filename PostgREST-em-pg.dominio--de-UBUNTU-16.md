@@ -54,9 +54,15 @@ Config file: `cat > postgrest.conf`
   server-host = "*4"
   server-port = 3000
 ^D
-./postgrest postgrest.cfg </dev/null >/var/log/postgrest.log 2>&1 &
+./postgrest postgrest.conf </dev/null >/var/log/postgrest.log 2>&1 &
 ```
+check `systemctl status postgresql` (if not exit) and the process pid.
 
+em seguida continuar a partir do guia em [hardening-postgrest](http://postgrest.com/en/v0.4/admin.html#hardening-postgrest).
+
+## testes
+* http://jats.science:3000/t devolve JSON com a tabela `t` que criamos acima.
+* http://jats.science:3000/t?select=note&label=eq.b  devolve JSON com `SELECT note FROM t WHERE label='b'`.
 
 ## Apoio
 * [how-to-install-and-use-postgresql-on-ubuntu-16-04](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-16-04)
