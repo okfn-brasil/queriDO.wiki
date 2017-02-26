@@ -20,8 +20,13 @@ O TrazDia é um [padrão de software](https://en.wikipedia.org/wiki/Software_des
   * `text/plain` normalizado com "extrato TXT do documento"
   * EPUB ou [BagIt](https://en.wikipedia.org/wiki/BagIt) com o documento e seus metadados, incluindo *digests* de autenticidade.
 
-* Terminologia e considerações sobre preservação de longo prazo (anos ou décadas), `nap.edu/`[Record Integrity and Authenticity](https://www.nap.edu/read/11332/chapter/7).
+* Terminologia e considerações sobre preservação de longo-prazo (anos ou décadas), [`nap.edu/`Record Integrity and Authenticity](https://www.nap.edu/read/11332/chapter/7). Capítulo 5 de *"Building an Electronic Records Archive at the National Archives and Records Administration: Recommendations for a Long-Term Strategy (2005)"*
 
+* [WHOIS](https://en.wikipedia.org/wiki/WHOIS) dos domínios onde se encontram disponibilizados os Diários Oficiais
+
+* Metadados das entidades (CNPJ de cada empresa, etc.) responsáveis pela publicação online, publicação original oficial, etc.  envolvidos na [cadeia](https://en.wikipedia.org/wiki/Supply_chain) de cada fascículo monitorado pelo TrazDia.
+
+* `crontab` e [iCalendar](https://en.wikipedia.org/wiki/ICalendar): referencial de repetição das verificações para garantir monitoramento de longo prazo sobre os sites ou espelhos de distribuição online dos Diários Oficiais.
 
 ## Especificação
 
