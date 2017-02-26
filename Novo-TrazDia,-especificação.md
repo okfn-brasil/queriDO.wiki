@@ -15,8 +15,7 @@ O TrazDia é uma aplicação baseada em um [padrão de software](https://en.wiki
 * Hashes: das [várias existentes](https://en.wikipedia.org/wiki/List_of_hash_functions), escolher apenas "padrões consagrados", 
   * [*Digest* criptográfica](https://en.wikipedia.org/wiki/Cryptographic_hash_function): SHA256, etc.
   * *Digest* de apoio (*checksum*): SHA1, CRC, MD5, etc.
-  * Referências: [validade atual dos checksums](http://security.stackexchange.com/questions/87375/why-are-md5-and-sha-1-still-used-for-checksums-and-certificates-if-they-are-call), [validade das composições de checksums](http://security.stackexchange.com/questions/152372/file-authenticity-verification-for-long-term-decades). Validade de [truncagem das hashes seguras](http://crypto.stackexchange.com/a/9436/42893).
-
+  * Referências: [validade atual dos checksums](http://security.stackexchange.com/questions/87375/why-are-md5-and-sha-1-still-used-for-checksums-and-certificates-if-they-are-call), [validade das composições de checksums](http://security.stackexchange.com/questions/152372/file-authenticity-verification-for-long-term-decades). Truncagem das hashes seguras: [aqui](http://crypto.stackexchange.com/a/9436/42893) e [aqui](http://security.stackexchange.com/a/72675/140435).
 * Outputs: 
   * CSV ou JSON com listas de URNs LEX, parciais ou canônicas, e *digests*.
   * [HTML5-polyglot](https://www.w3.org/TR/html-polyglot/) [UTF-8](https://en.wikipedia.org/wiki/UTF-8).
