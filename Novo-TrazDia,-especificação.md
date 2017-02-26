@@ -26,3 +26,10 @@ O TrazDia é um [padrão de software](https://en.wikipedia.org/wiki/Software_des
 ## Especificação
 
 ...
+
+### Casos de uso 
+... breve descrição dos casos de uso com [yUML](https://yuml.me/diagram/scruffy/usecase/samples) ...
+
+### Endpoints
+... especificação completa da API via [padrão OpenAPI](https://www.openapis.org), oferecendo página HTML com [Swagger tools](http://swagger.io/tools/).
+
