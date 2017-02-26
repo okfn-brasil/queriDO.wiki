@@ -2,7 +2,7 @@ O nome "TrazDia" foi adotado no Diário Livre, está sendo utilizado como rótul
 
 ## Definição geral
 
-O TrazDia é um [padrão de software](https://en.wikipedia.org/wiki/Software_design_pattern) do tipo [*Web crawler*](https://en.wikipedia.org/wiki/Web_crawler) especializado em [Diários Oficiais](https://en.wikipedia.org/wiki/Government_gazette), onde diferentes diários ou edições são abstraídos através de [*strategy*](https://en.wikipedia.org/wiki/Strategy_pattern).
+O TrazDia é uma aplicação baseada em um [padrão de software](https://en.wikipedia.org/wiki/Software_design_pattern) do tipo [*Web crawler*](https://en.wikipedia.org/wiki/Web_crawler) especializado em [Diários Oficiais](https://en.wikipedia.org/wiki/Government_gazette), onde diferentes diários ou edições são abstraídos através de [*strategy*](https://en.wikipedia.org/wiki/Strategy_pattern).
 
 ## Padrões de referência
 
@@ -15,7 +15,7 @@ O TrazDia é um [padrão de software](https://en.wikipedia.org/wiki/Software_des
 * Hashes: das [várias existentes](https://en.wikipedia.org/wiki/List_of_hash_functions), escolher apenas "padrões consagrados", 
   * [*Digest* criptográfica](https://en.wikipedia.org/wiki/Cryptographic_hash_function): SHA256, etc.
   * *Digest* de apoio (*checksum*): SHA1, CRC, MD5, etc.
-  * Referências: [validade atual dos checksums](http://security.stackexchange.com/questions/87375/why-are-md5-and-sha-1-still-used-for-checksums-and-certificates-if-they-are-call), [validade das composições de checksums](http://security.stackexchange.com/questions/152372/file-authenticity-verification-for-long-term-decades).
+  * Referências: [validade atual dos checksums](http://security.stackexchange.com/questions/87375/why-are-md5-and-sha-1-still-used-for-checksums-and-certificates-if-they-are-call), [validade das composições de checksums](http://security.stackexchange.com/questions/152372/file-authenticity-verification-for-long-term-decades). Validade de [truncagem das hashes seguras](http://crypto.stackexchange.com/a/9436/42893).
 
 * Outputs: 
   * CSV ou JSON com listas de URNs LEX, parciais ou canônicas, e *digests*.
