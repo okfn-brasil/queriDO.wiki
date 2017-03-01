@@ -2,7 +2,7 @@ O nome "TrazDia" foi adotado no Diário Livre, está sendo utilizado como rótul
 
 ## Definição geral
 
-O TrazDia é uma aplicação baseada em um [padrão de software](https://en.wikipedia.org/wiki/Software_design_pattern) do tipo [*Web crawler*](https://en.wikipedia.org/wiki/Web_crawler) especializado em [Diários Oficiais](https://en.wikipedia.org/wiki/Government_gazette), onde diferentes diários ou edições são abstraídos através de [*strategy*](https://en.wikipedia.org/wiki/Strategy_pattern).
+O TrazDia é uma aplicação especializado em capturar [Diários Oficiais](https://en.wikipedia.org/wiki/Government_gazette), onde diferentes diários ou edições são abstraídos através de um padrão de design chamado [*strategy*](https://en.wikipedia.org/wiki/Strategy_pattern), ou seja, o código é agnóstico com relação às implementações específicas dos diferentes diários, sempre retornando a mesma estrutura, não importa de onde veio o diário.
 
 ## Padrões de referência
 
