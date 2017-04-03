@@ -1,3 +1,6 @@
+A seguir copia/cola de "lixos" (jaja deletemos) e "lembretes" (precisamos transformar em texto legivel).
+
+# Arquitetura do sistema
 
 Teremos dois pacotes bem independentes:
 
