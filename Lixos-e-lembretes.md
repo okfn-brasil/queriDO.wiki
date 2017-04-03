@@ -194,3 +194,17 @@ Examples:
 * Oficial /usr/share/doc/nginx-doc/examples/
 * [example of PHP site config](https://gist.github.com/ghalusa/94614f546d2ee1dc8a70)
 
+## Resultados de testes (RODANDO)
+
+```sh
+cd ~
+git clone https://github.com/okfn-brasil/queriDO.git
+cd queriDO
+mkdir html_clean
+php src/clean2.php 
+```
+
+gera os HTMLs que substituiriam aqueles da pasta preservada como `/html`.
+
+Rodando Python's: por hora o principal demonstrar como a pasta `/newhtml`  foi obtida, pois será o algoritmo de coleta e seus resultados sujeitos da *preservação digital*.
+
