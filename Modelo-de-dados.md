@@ -5,6 +5,8 @@ via https://yuml.me  temos
 [Categoria|isSub]1---0..*[Objeto]
 [Categoria]<>-1..*>[Categoria]
 
+[Estilo|colunas;fontes;etc]1---0..*[Fascículo]
+
 [Objeto]^-[Matéria]
 [Objeto]^-[Sumário]
 [Objeto]^-[Propaganda]
@@ -15,4 +17,4 @@ via https://yuml.me  temos
 [Objeto]1---0..*[PDFimg]
 ```
 
-![](http://yuml.me/ed2b7df7)
+[![](http://yuml.me/ed2b7df7)](http://yuml.me/ed2b7df7)
