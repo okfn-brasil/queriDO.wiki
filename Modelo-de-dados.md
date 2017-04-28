@@ -19,3 +19,6 @@ via https://yuml.me  temos
 ```
 
 [![](https://yuml.me/e6aad907)](https://yuml.me/e6aad907)
+
+
+A representação dos arquivos PDF através de tabelas está [ilustrada nesta planilha com estatísticas](https://docs.google.com/spreadsheets/d/1HU5-4Z8_P3nRij3YySApcVEW9nFoPXveeVxAeHdn6eA/edit#gid=960231532)
