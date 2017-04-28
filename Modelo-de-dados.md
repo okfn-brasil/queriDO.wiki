@@ -1,7 +1,7 @@
 via https://yuml.me  temos 
 ```
 [Periodico|-issn;name;abbrev;info]<>-1..*>[Fascículo|-id;data;info]
-[Fascículo]<>-1..*>[Objeto|-id;data;categId;conteudo;info]
+[Fascículo]<>-1..*>[Objeto|-id;conteudo;info]
 [Categoria]1---0..*[Objeto]
 [Categoria]<>---*[Subcategoria]
 [Categoria]^-[Subcategoria]
