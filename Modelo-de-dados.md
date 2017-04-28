@@ -2,8 +2,9 @@ via https://yuml.me  temos
 ```
 [Periodico|-issn;name;abbrev;info]<>-1..*>[Fascículo|-id;data;info]
 [Fascículo]<>-1..*>[Objeto|-id;data;categId;conteudo;info]
-[Categoria|isSub]1---0..*[Objeto]
-[Categoria]<>-1..*>[Categoria]
+[Categoria]1---0..*[Objeto]
+[Categoria]<>---*[Subcategoria]
+[Categoria]^-[Subcategoria]
 
 [Estilo|colunas;fontes;etc]1---0..*[Fascículo]
 
@@ -17,4 +18,4 @@ via https://yuml.me  temos
 [Objeto]1---0..*[PDFimg]
 ```
 
-[![](https://yuml.me/58610494)](https://yuml.me/58610494)
+[![](https://yuml.me/ad288b5c)](https://yuml.me/ad288b5c)
