@@ -2,6 +2,8 @@
 
 Sugestão: criar [miniguia](https://github.com/okfn-brasil/miniguias) a partir das sugestões didáticas de [deste artigo](https://medium.com/@peterkrauss/autenticidade-e-integridade-de-documentos-p%C3%BAblicos-aabea5389f4b)
 
+Referência de algoritmo: https://github.com/okfn-brasil/discussOKBr-assets/wiki/Checksums
+
 ## Relação integridade-autenticidade
 
 Um garrafa de água tem seu *volume integral* se confirmamos ao abrir que o volume de água bate com o volume indicado no rótulo. A "integralidade do volume de água" portanto estaria garantida pela capacidade do consumidor final de conferir (auditar) o volume. Se simplesmente beber no gargalo, sem nem mesmo conferir a quantidade de copos, perde o direito de reclamar da falta de volume.
