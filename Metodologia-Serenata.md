@@ -1,6 +1,6 @@
 Ver artigo [Como cidadãos empoderados podem conversar com deputados?](https://medium.com/d/a24ad4020f1b) do Cuducos.
 
-1. Com base na lei e no bom-sendo, a curadoria cria uma hipótese de como os atos registrados no Diário Oficial podem ter uma origem regular ou ilícita;
+1. Com base na Lei, na Ciência e no bom-senso, a curadoria cria uma hipótese de como os atos registrados no Diário Oficial podem ter uma origem regular ou ilícita;
 
 2. A curadoria escreve essa hipótese em forma de asserções lógicas e queries, para que nossa os experts busquem nos milhões de textos quais casos batem com a hipótese, ou seja, quais dariam origem a  suspeitas;
 
